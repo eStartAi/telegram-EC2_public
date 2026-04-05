@@ -1,0 +1,13 @@
+[Unit]
+Description=Telegram EC2 Bot
+After=network.target
+
+[Service]
+WorkingDirectory=/home/ubuntu/telegram-ec2-bot
+ExecStart=/home/ubuntu/telegram-ec2-bot/venv/bin/python3 /home/ubuntu/telegram-ec2-bot/bot.py
+Restart=always
+User=ubuntu
+Environment="PYTHONUNBUFFERED=1"
+
+[Install]
+WantedBy=multi-user.target

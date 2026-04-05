@@ -1,0 +1,11 @@
+.env
+.env.*
+venv/
+__pycache__/
+*.pyc
+nohup.out
+
+# Secrets
+.env
+*.pem
+__pycache__/
